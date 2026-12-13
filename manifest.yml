@@ -1,0 +1,9 @@
+applications:
+  - name: btp-orders-service
+    memory: 128M
+    instances: 1
+    random-route: true
+    buildpacks: [nodejs_buildpack]
+    health-check-type: http
+    health-check-http-endpoint: /healthz
+    services: [cloud-logging]
