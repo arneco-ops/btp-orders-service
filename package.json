@@ -9,7 +9,7 @@
   "scripts": {
     "start": "node server.js",
     "test": "node --test",
-    "verify-release": "npm test && git rev-parse HEAD > .release"
+    "verify-release": "npm test && node scripts/write-release.js"
   },
   "files": [
     "server.js",
