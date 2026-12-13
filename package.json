@@ -3,9 +3,19 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "engines": { "node": "22.x" },
+  "engines": {
+    "node": "22.x"
+  },
   "scripts": {
     "start": "node server.js",
-    "test": "node --test"
-  }
+    "test": "node --test",
+    "verify-release": "npm test && git rev-parse HEAD > .release"
+  },
+  "files": [
+    "server.js",
+    "orders.js",
+    "data/orders.json",
+    "manifest.yml",
+    ".release"
+  ]
 }
